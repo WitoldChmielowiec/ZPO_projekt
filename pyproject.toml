@@ -1,0 +1,22 @@
+[project]
+name = "connect4"
+version = "0.1.0"
+description = "Connect 4 in the terminal"
+requires-python = ">=3.11"
+dependencies = ["pygame>=2.6"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["connect4"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

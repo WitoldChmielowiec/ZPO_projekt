@@ -2,8 +2,7 @@
 Główny plik aplikacji.
 """
 
-import board
-import players
+from connect4 import board, players
 
 
 def main():

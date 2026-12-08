@@ -1,4 +1,4 @@
-from src.board import Board, Disk
+from connect4.board import Board, Disk
 
 
 class TestBoardInitialization:

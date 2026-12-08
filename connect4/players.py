@@ -2,7 +2,7 @@
 Plik odpowiedzialny za implementacji klas graczy, w tym gracza ludzkiego oraz gracza komputerowego.
 """
 
-from board import Disk
+from connect4.board import Disk
 
 
 class Player:

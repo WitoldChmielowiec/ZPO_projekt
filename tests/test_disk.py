@@ -1,4 +1,4 @@
-from src.board import Disk
+from connect4.board import Disk
 
 
 class TestDiskColor:

@@ -2,9 +2,12 @@
 Projekt na przedmiot "Zaawansowane programowanie obiektowe"
 
 ## Opis projektu
-Implementacja gry Connect-4 w języku Python z wykorzystaniem programowania obiektowego. Aktualna wersja gry umożliwia rozgrywkę dla dwóch graczy w terminalu. W przyszłości planowane jest dodanie możliwości gry z komputerem oraz implementacja interfejsu graficznego.
+Implementacja gry Connect-4 w języku Python z wykorzystaniem programowania obiektowego. Aktualna wersja gry umożliwia rozgrywkę dla dwóch graczy w terminalu. W przyszłości planowane jest dodanie możliwości gry z komputerem oraz implementacja interfejsu graficznego w pygame.
 
 ## Instalacja i uruchomienie
+
+Testowano na systemie Windows 10 i Windows 11, z wersją Pythona 3.13.13
+
 ### Uruchomienie programu z kodu źródłowego:
 ```PowerShell
 python -m venv .venv
@@ -13,7 +16,7 @@ pip install -e ".[dev]"
 python -m connect4
 ```
 
-### Uruchomienie programu z pliku wykonywalnego:
+### Uruchomienie programu z paczki wydania:
 Pobierz .whl z Releases, a następnie:
 ```PowerShell
 python -m venv .venv
@@ -35,4 +38,9 @@ TODO
 TODO
 
 ## Rejestr użycia LLM
-TODO
+
+| Plik | Narzędzie | Opis |
+|------|---------|------|
+| pyproject.toml | Claude | Wygenerowanie szablonu, uzupełnione ręczne |
+| ci.yml i release.yml | Claude | Większość napisana ręcznie i poprawione przez Claude |
+|  | GitHub Copilot | Biężące podpowiedzi w trakcie pisania kodu, zawsze sprawdzane i poprawiane ręcznie |

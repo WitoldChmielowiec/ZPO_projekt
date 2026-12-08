@@ -55,10 +55,7 @@ class Board:
         # wiesze
         for row in self.board:
             for i in range(4):
-                if (
-                    row[i] is not None
-                    and row[i] == row[i + 1] == row[i + 2] == row[i + 3]
-                ):
+                if row[i] is not None and row[i] == row[i + 1] == row[i + 2] == row[i + 3]:
                     return self.get_player_from_disk(row[i])
 
         # kolumny
@@ -119,10 +116,5 @@ class Board:
     def __repr__(self):
         out = ""
         for row in self.board:
-            out += (
-                " | ".join(
-                    f"{str(cell) if cell is not None else ' ':^3}" for cell in row
-                )
-                + "\n"
-            )
+            out += " | ".join(f"{str(cell) if cell is not None else ' ':^3}" for cell in row) + "\n"
         return out

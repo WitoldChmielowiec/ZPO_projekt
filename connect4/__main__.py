@@ -6,9 +6,7 @@ from connect4 import board, players
 
 
 def main():
-    B = board.Board(
-        players.HumanPlayer("Gracz 1", "R"), players.HumanPlayer("Gracz 2", "Y")
-    )
+    B = board.Board(players.HumanPlayer("Gracz 1", "R"), players.HumanPlayer("Gracz 2", "Y"))
 
     while not B.is_board_full() and B.check_winner() is None:
         B.next_move()

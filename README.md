@@ -8,14 +8,6 @@ Implementacja gry Connect-4 w języku Python z wykorzystaniem programowania obie
 
 Testowano na systemie Windows 10 i Windows 11, z wersją Pythona 3.13.13
 
-### Uruchomienie programu z kodu źródłowego:
-```PowerShell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -e ".[dev]"
-python -m connect4
-```
-
 ### Uruchomienie programu z paczki wydania:
 Pobierz .whl z Releases, a następnie:
 ```PowerShell
@@ -25,11 +17,22 @@ pip install connect4-X.Y.Z-py3-none-any.whl
 python -m connect4
 ```
 
-### Uruchomienie testów:
+### Uruchomienie programu z kodu źródłowego:
+Pobierz .zip z Releases, rozpakuj w wybranym katalogu:
 ```PowerShell
-python -m pytest
+python -m venv .venv
+.venv\Scripts\activate
+pip install -e ".[dev]"
+python -m connect4
 ```
 
+#### Uruchomienie testów:
+```PowerShell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -e ".[dev]"
+python -m pytest
+```
 
 ## Diagram klas
 TODO
@@ -43,4 +46,4 @@ TODO
 |------|---------|------|
 | pyproject.toml | Claude | Wygenerowanie szablonu, uzupełnione ręczne |
 | ci.yml i release.yml | Claude | Większość napisana ręcznie i poprawione przez Claude |
-|  | GitHub Copilot | Biężące podpowiedzi w trakcie pisania kodu, zawsze sprawdzane i poprawiane ręcznie |
+| --- | GitHub Copilot | Biężące podpowiedzi w trakcie pisania kodu, zawsze sprawdzane i poprawiane ręcznie |
